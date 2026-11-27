@@ -1,0 +1,8 @@
+name: jamdustry
+displayName: Jamdustry 0.1
+author: Jam0range
+description: Erekier vanilla improver
+version: 0.1
+minGameVersion: 160.7
+dependencies: []
+hidden: false
