@@ -29,15 +29,21 @@ const extractor = extend(GenericCrafter, "drill_big", {
     }
 });
 
+extractor.consumeLiquid(Liquids.nitrogen, 0.2);
+extractor.consumeLiquid(Liquids.cyanogen, 0.2);
+extractor.consumeItem(Items.carbide, 1);
+extractor.consumePower(8);
 extractor.size = 5;
-extractor.health = 1200;
-extractor.itemCapacity = 50;
+extractor.health = 3000;
+extractor.itemCapacity = 10;
 extractor.hasItems = true;
-extractor.craftTime = 10;
+extractor.craftTime = 300;
 
 extractor.requirements = ItemStack.with(
-    Items.beryllium, 100,
-    Items.tungsten, 75
+    Items.tungsten, 550,
+    Items.silicon, 50,
+    Items.graphite, 250,
+    Items.carbide, 100
 );
 
 extractor.category = Category.production;
