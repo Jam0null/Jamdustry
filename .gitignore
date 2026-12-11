@@ -1,0 +1,13 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.iml
+.idea/
+.vscode/
+
+# Logs / temp
+*.log
+*.tmp
+build/
+out/
